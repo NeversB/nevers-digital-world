@@ -1,0 +1,1594 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Mobile responsiveness -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO -->
+    <title>Nevers Digital World | Android & iPhone Repair Services</title>
+
+    <meta name="description"
+          content="Nevers Digital World provides professional Android and iPhone software services, phone hardware repair, diagnostics, accessories and mobile phone repair training.">
+
+    <meta name="keywords"
+          content="phone repair, Android repair, iPhone repair, phone flashing, firmware, smartphone repair, mobile phone training, Malawi">
+
+    <meta name="author" content="Nevers Digital World">
+
+    <!-- Social media preview -->
+    <meta property="og:title" content="Nevers Digital World">
+    <meta property="og:description"
+          content="Professional Android & iPhone software, hardware repair and mobile phone training.">
+    <meta property="og:type" content="website">
+
+    <style>
+
+        /* ==============================
+           BASIC RESET
+        ============================== */
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f7f8fa;
+            color: #202124;
+            line-height: 1.6;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+
+        /* ==============================
+           HEADER
+        ============================== */
+
+        header {
+            background: #ffffff;
+            border-bottom: 1px solid #e5e7eb;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .navbar {
+            max-width: 1150px;
+            margin: auto;
+            padding: 15px 20px;
+
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 800;
+            color: #111827;
+        }
+
+        .logo span {
+            color: #0b63ce;
+        }
+
+        .tagline {
+            font-size: 11px;
+            color: #6b7280;
+            margin-top: 2px;
+        }
+
+        nav {
+            display: flex;
+            gap: 24px;
+            align-items: center;
+        }
+
+        nav a {
+            font-size: 14px;
+            font-weight: 600;
+            color: #374151;
+        }
+
+        nav a:hover {
+            color: #0b63ce;
+        }
+
+        .nav-button {
+            background: #0b63ce;
+            color: white !important;
+            padding: 10px 16px;
+            border-radius: 6px;
+        }
+
+        .menu-button {
+            display: none;
+            border: none;
+            background: none;
+            font-size: 26px;
+            cursor: pointer;
+        }
+
+
+        /* ==============================
+           HERO
+        ============================== */
+
+        .hero {
+            background: #111827;
+            color: white;
+            padding: 90px 20px;
+        }
+
+        .hero-container {
+            max-width: 1150px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 50px;
+            align-items: center;
+            
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            line-height: 1.1;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #3b9cff;
+        }
+
+        .hero p {
+            font-size: 18px;
+            color: #d1d5db;
+            max-width: 650px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .button {
+            display: inline-block;
+            padding: 13px 22px;
+            border-radius: 6px;
+            font-weight: 700;
+            border: none;
+            cursor: pointer;
+        }
+
+        .button-primary {
+            background: #0b63ce;
+            color: white;
+        }
+
+        .button-primary:hover {
+            background: #084d9f;
+        }
+
+        .button-light {
+            background: white;
+            color: #111827;
+        }
+
+        .hero-card {
+            background: #1f2937;
+            padding: 30px;
+            border-radius: 10px;
+            border: 1px solid #374151;
+        }
+
+        .hero-card h3 {
+            margin-bottom: 15px;
+            font-size: 21px;
+        }
+
+        .hero-card ul {
+            list-style: none;
+        }
+
+        .hero-card li {
+            padding: 9px 0;
+            border-bottom: 1px solid #374151;
+            color: #d1d5db;
+        }
+
+        .hero-card li:last-child {
+            border-bottom: none;
+        }
+
+
+        /* ==============================
+           PROMOTION
+        ============================== */
+
+        .promotion {
+            background: #0b63ce;
+            color: white;
+            padding: 15px 20px;
+            text-align: center;
+        }
+
+        .promotion strong {
+            font-size: 16px;
+        }
+
+        .promotion span {
+            margin-left: 8px;
+            color: #e0efff;
+        }
+
+
+        /* ==============================
+           GENERAL SECTIONS
+        ============================== */
+
+        section {
+            padding: 75px 20px;
+        }
+
+        .container {
+            max-width: 1150px;
+            margin: auto;
+        }
+
+        .section-heading {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-heading h2 {
+            font-size: 34px;
+            color: #111827;
+            margin-bottom: 10px;
+        }
+
+        .section-heading p {
+            max-width: 650px;
+            margin: auto;
+            color: #6b7280;
+        }
+
+
+        /* ==============================
+           SERVICES
+        ============================== */
+
+        .services {
+            background: #ffffff;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .service-card {
+            background: #f8fafc;
+            border: 1px solid #e5e7eb;
+            padding: 28px;
+            border-radius: 8px;
+            transition: 0.2s;
+        }
+
+        .service-card:hover {
+            transform: translateY(-3px);
+            border-color: #0b63ce;
+        }
+
+        .service-icon {
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .service-card h3 {
+            margin-bottom: 10px;
+            color: #111827;
+        }
+
+        .service-card p {
+            color: #6b7280;
+            font-size: 14px;
+        }
+
+
+        /* ==============================
+           WHY US
+        ============================== */
+
+        .why-us {
+            background: #f7f8fa;
+        }
+
+        .why-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+
+        .why-card {
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            border: 1px solid #e5e7eb;
+        }
+
+        .why-card h3 {
+            font-size: 17px;
+            margin-bottom: 8px;
+        }
+
+        .why-card p {
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+
+        /* ==============================
+           TRAINING
+        ============================== */
+
+        .training {
+            background: #111827;
+            color: white;
+        }
+
+        .training .section-heading h2 {
+            color: white;
+        }
+
+        .training .section-heading p {
+            color: #cbd5e1;
+        }
+
+        .training-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .training-card {
+            background: #1f2937;
+            border: 1px solid #374151;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .training-card h3 {
+            margin-bottom: 15px;
+            color: #ffffff;
+        }
+
+        .training-card ul {
+            list-style: none;
+        }
+
+        .training-card li {
+            padding: 7px 0;
+            color: #d1d5db;
+        }
+
+        .training-card li::before {
+            content: "✓ ";
+            color: #3b9cff;
+            font-weight: bold;
+        }
+
+
+        /* ==============================
+           BUSINESS SKILLS
+        ============================== */
+
+        .business {
+            background: white;
+        }
+
+        .business-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .business-card {
+            border: 1px solid #e5e7eb;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        .business-card h3 {
+            margin-bottom: 10px;
+        }
+
+        .business-card p {
+            color: #6b7280;
+            font-size: 14px;
+        }
+
+
+        /* ==============================
+           ABOUT
+        ============================== */
+
+        .about {
+            background: #f7f8fa;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about h2 {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            color: #5f6368;
+            margin-bottom: 15px;
+        }
+
+        .about-box {
+            background: white;
+            padding: 30px;
+            border: 1px solid #e5e7eb;
+            border-radius: 8px;
+        }
+
+        .about-box h3 {
+            margin-bottom: 15px;
+        }
+
+        .about-box p {
+            font-size: 14px;
+        }
+
+
+        /* ==============================
+           CALL TO ACTION
+        ============================== */
+
+        .cta {
+            background: #0b63ce;
+            color: white;
+            text-align: center;
+        }
+
+        .cta h2 {
+            font-size: 35px;
+            margin-bottom: 12px;
+        }
+
+        .cta p {
+            color: #e0efff;
+            max-width: 650px;
+            margin: 0 auto 25px;
+        }
+
+
+        /* ==============================
+           CONTACT
+        ============================== */
+
+        .contact {
+            background: white;
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 25px;
+        }
+
+        .contact-card {
+            border: 1px solid #e5e7eb;
+            padding: 30px;
+            border-radius: 8px;
+        }
+
+        .contact-item {
+            margin-bottom: 20px;
+        }
+
+        .contact-item strong {
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .contact-item span {
+            color: #6b7280;
+        }
+
+
+        /* ==============================
+           FOOTER
+        ============================== */
+
+        footer {
+            background: #111827;
+            color: white;
+            padding: 45px 20px 20px;
+        }
+
+        .footer-grid {
+            max-width: 1150px;
+            margin: auto;
+
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 40px;
+        }
+
+        footer h3 {
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            color: #9ca3af;
+            font-size: 14px;
+        }
+
+        footer ul {
+            list-style: none;
+        }
+
+        footer li {
+            margin-bottom: 8px;
+            color: #9ca3af;
+            font-size: 14px;
+        }
+
+        .copyright {
+            max-width: 1150px;
+            margin: 35px auto 0;
+            padding-top: 20px;
+            border-top: 1px solid #374151;
+            color: #9ca3af;
+            font-size: 13px;
+        }
+
+
+        /* ==============================
+           FLOATING WHATSAPP
+        ============================== */
+
+        .whatsapp {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+
+            background: #25D366;
+            color: white;
+
+            width: 58px;
+            height: 58px;
+
+            border-radius: 50%;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-size: 28px;
+            font-weight: bold;
+
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+
+            z-index: 999;
+        }
+
+        .whatsapp:hover {
+            transform: scale(1.05);
+        }
+
+
+        /* ==============================
+           MOBILE
+        ============================== */
+
+        @media (max-width: 900px) {
+
+            .hero-container {
+                grid-template-columns: 1fr;
+            }
+
+            .service-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .why-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .business-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .training-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+
+        @media (max-width: 650px) {
+
+            .navbar {
+                position: relative;
+            }
+
+            .menu-button {
+                display: block;
+            }
+
+            nav {
+                display: none;
+
+                position: absolute;
+                top: 70px;
+                left: 0;
+                right: 0;
+
+                background: white;
+
+                padding: 20px;
+
+                flex-direction: column;
+                align-items: stretch;
+
+                border-bottom: 1px solid #ddd;
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            nav a {
+                padding: 10px 0;
+            }
+
+            .hero {
+                padding: 65px 20px;
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 16px;
+            }
+
+            .service-grid,
+            .why-grid,
+            .business-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .section-heading h2 {
+                font-size: 28px;
+            }
+
+            .about h2 {
+                font-size: 28px;
+            }
+
+            .cta h2 {
+                font-size: 28px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+            }
+
+        }
+
+    </style>
+</head>
+
+
+<body>
+
+
+<!-- =====================================
+     HEADER
+===================================== -->
+
+<header>
+
+    <div class="navbar">
+
+        <div>
+            <div class="logo">
+                NEVERS <span>DIGITAL WORLD</span>
+            </div>
+
+            <div class="tagline">
+                Mobile Repair • Software • Hardware • Training
+            </div>
+        </div>
+
+
+        <button class="menu-button" onclick="toggleMenu()">
+            ☰
+        </button>
+
+
+        <nav id="navigation">
+
+            <a href="#home">Home</a>
+
+            <a href="#services">Services</a>
+
+            <a href="#training">Training</a>
+
+            <a href="#about">About</a>
+
+            <a href="#contact">Contact</a>
+
+            <a class="nav-button"
+               href="https://wa.me/265882251051"
+               target="_blank">
+                WhatsApp
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+
+<!-- =====================================
+     PROMOTIONAL BAR
+===================================== -->
+
+<div class="promotion">
+
+    <strong>Professional Mobile Phone Services</strong>
+
+    <span>
+        Android • iPhone • Software • Hardware • Diagnostics
+    </span>
+
+</div>
+
+
+
+<!-- =====================================
+     HERO
+===================================== -->
+
+<section class="hero" id="home">
+
+    <div class="hero-container">
+
+        <div>
+
+            <h1>
+                Professional
+                <span>Mobile Phone</span>
+                Repair & Services
+            </h1>
+
+            <p>
+                Reliable Android and iPhone software services,
+                hardware repairs, diagnostics and practical mobile
+                phone technical training.
+            </p>
+
+
+            <div class="hero-buttons">
+
+                <a class="button button-primary"
+                   href="#services">
+                    View Our Services
+                </a>
+
+                <a class="button button-light"
+                   href="https://wa.me/265882251051"
+                   target="_blank">
+                    Contact Us
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-card">
+
+            <h3>
+                What We Do
+            </h3>
+
+            <ul>
+
+                <li>📱 Android Software Services</li>
+
+                <li>🍎 iPhone Services</li>
+
+                <li>🔧 Hardware Repair</li>
+
+                <li>⚡ Charging & Power Diagnosis</li>
+
+                <li>🔬 Board-Level Repair</li>
+
+                <li>🎓 Mobile Repair Training</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     SERVICES
+===================================== -->
+
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Our Services</h2>
+
+            <p>
+                Professional mobile-device services for
+                software problems, hardware faults and technical
+                diagnostics.
+            </p>
+
+        </div>
+
+
+        <div class="service-grid">
+
+
+            <div class="service-card">
+
+                <div class="service-icon">📱</div>
+
+                <h3>Android Software</h3>
+
+                <p>
+                    Software troubleshooting, firmware installation,
+                    system recovery, boot problems and supported
+                    Android servicing.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🍎</div>
+
+                <h3>iPhone Services</h3>
+
+                <p>
+                    iPhone software restoration, recovery,
+                    diagnostics and supported software servicing.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🔧</div>
+
+                <h3>Hardware Repair</h3>
+
+                <p>
+                    Screen, battery, charging-port, speaker,
+                    microphone, camera and other hardware repairs.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">⚡</div>
+
+                <h3>Phone Diagnostics</h3>
+
+                <p>
+                    Professional fault identification before
+                    repair, helping customers avoid unnecessary
+                    part replacement.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🔬</div>
+
+                <h3>Board-Level Repair</h3>
+
+                <p>
+                    Advanced electronics diagnosis and
+                    component-level repair for suitable devices.
+                </p>
+
+            </div>
+
+
+            <div class="service-card">
+
+                <div class="service-icon">🧰</div>
+
+                <h3>Technical Support</h3>
+
+                <p>
+                    Technical assistance, device setup,
+                    troubleshooting and professional mobile
+                    technology support.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     WHY CHOOSE US
+===================================== -->
+
+<section class="why-us">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Why Choose Nevers Digital World?</h2>
+
+            <p>
+                We focus on proper diagnosis, professional
+                workmanship and practical technology skills.
+            </p>
+
+        </div>
+
+
+        <div class="why-grid">
+
+
+            <div class="why-card">
+
+                <h3>Professional Approach</h3>
+
+                <p>
+                    Every repair begins with diagnosis rather
+                    than unnecessary part replacement.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <h3>Software + Hardware</h3>
+
+                <p>
+                    We understand both the software and physical
+                    side of modern smartphones.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <h3>Customer Focused</h3>
+
+                <p>
+                    Clear communication, responsible handling
+                    and proper testing after repair.
+                </p>
+
+            </div>
+
+
+            <div class="why-card">
+
+                <h3>Practical Skills</h3>
+
+                <p>
+                    Our training focuses on real technical
+                    knowledge that can become a business.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     TRAINING
+===================================== -->
+
+<section class="training" id="training">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Mobile Phone Repair Training</h2>
+
+            <p>
+                Learn the technical skills required to diagnose,
+                service and repair modern smartphones.
+            </p>
+
+        </div>
+
+
+        <div class="training-grid">
+
+
+            <div class="training-card">
+
+                <h3>Technical Training</h3>
+
+                <ul>
+
+                    <li>Smartphone fundamentals</li>
+
+                    <li>Android architecture</li>
+
+                    <li>Android firmware & software</li>
+
+                    <li>ADB & Fastboot</li>
+
+                    <li>iPhone software & recovery</li>
+
+                    <li>Phone hardware</li>
+
+                    <li>Electronics fundamentals</li>
+
+                    <li>Multimeter diagnosis</li>
+
+                    <li>Soldering & microsoldering</li>
+
+                    <li>Board-level troubleshooting</li>
+
+                </ul>
+
+            </div>
+
+
+            <div class="training-card">
+
+                <h3>Business Skills</h3>
+
+                <ul>
+
+                    <li>Starting a phone repair business</li>
+
+                    <li>Setting repair prices</li>
+
+                    <li>Customer service</li>
+
+                    <li>Parts management</li>
+
+                    <li>Repair records</li>
+
+                    <li>Marketing your shop</li>
+
+                    <li>Managing business expenses</li>
+
+                    <li>Building customer trust</li>
+
+                    <li>Managing profits</li>
+
+                    <li>Growing a repair business</li>
+
+                </ul>
+
+            </div>
+
+        </div>
+
+
+        <div style="text-align:center; margin-top:35px;">
+
+            <a class="button button-primary"
+               href="https://wa.me/26588221051"
+               target="_blank">
+
+                Ask About Training
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =====================================
+     BUSINESS SKILLS
+===================================== -->
+
+<section class="business">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Turn Technical Skills Into Business</h2>
+
+            <p>
+                The goal is not only to repair phones.
+                The goal is to build valuable skills that can
+                support a sustainable business.
+            </p>
+
+        </div>
+
+
+        <div class="business-grid">
+
+
+            <div class="business-card">
+
+                <h3>Learn</h3>
+
+                <p>
+                    Build strong knowledge of smartphone software,
+                    hardware, electronics and diagnostics.
+                </p>
+
+            </div>
+
+
+            <div class="business-card">
+
+                <h3>Practice</h3>
+
+                <p>
+                    Work through practical repair cases and
+                    develop confidence before handling customer
+                    devices.
+                </p>
+
+            </div>
+
+
+            <div class="business-card">
+
+                <h3>Build</h3>
+
+                <p>
+                    Develop the customer-service and business
+                    skills needed to operate a professional
+                    repair shop.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     ABOUT
+===================================== -->
+
+<section class="about" id="about">
+
+    <div class="container">
+
+        <div class="about-grid">
+
+
+            <div>
+
+                <h2>
+                    About Nevers Digital World
+                </h2>
+
+                <p>
+                    Nevers Digital World is focused on practical
+                    digital technology services, mobile phone
+                    repair and technical skills development.
+                </p>
+
+                <p>
+                    Our goal is to provide reliable mobile-device
+                    services while helping people develop practical
+                    technical and business skills.
+                </p>
+
+                <p>
+                    From smartphone software to hardware
+                    diagnostics, we believe that proper knowledge
+                    and careful workmanship are the foundation of
+                    professional repair.
+                </p>
+
+            </div>
+
+
+            <div class="about-box">
+
+                <h3>
+                    Our Mission
+                </h3>
+
+                <p>
+                    To provide dependable mobile technology
+                    services and practical technical training
+                    that helps individuals and businesses solve
+                    real technology problems.
+                </p>
+
+                <br>
+
+                <h3>
+                    Our Vision
+                </h3>
+
+                <p>
+                    To build a trusted mobile technology service
+                    and training brand known for practical skills,
+                    honest service and professional workmanship.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     CALL TO ACTION
+===================================== -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2>
+            Need Your Phone Repaired?
+        </h2>
+
+        <p>
+            Contact Nevers Digital World for mobile phone
+            software services, hardware repair and diagnostics.
+        </p>
+
+
+        <a class="button button-light"
+           href="https://wa.me/265882251051"
+           target="_blank">
+
+            Contact Us on WhatsApp
+
+        </a>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================
+     CONTACT
+===================================== -->
+
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <div class="section-heading">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                Get in touch for repair services, technical
+                support or training information.
+            </p>
+
+        </div>
+
+
+        <div class="contact-grid">
+
+
+            <div class="contact-card">
+
+                <div class="contact-item">
+
+                    <strong>📞 Phone</strong>
+
+                    <span>
+                        +265 882 251 051
+                    </span>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>💬 WhatsApp</strong>
+
+                    <span>
+                      +265 882 251 051
+                    </span>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>📍 Location</strong>
+                    <span>
+                       We are located at Area 46 lilongwe, Malawi.
+                    </span>
+
+                </div>
+
+
+                <div class="contact-item">
+
+                    <strong>🕒 Opening Hours</strong>
+
+                    <span>
+                        Monday – Saturday: 08:00 – 05:00
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <h3>
+                    Visit or Contact Us
+                </h3>
+
+                <p style="margin:15px 0;color:#6b7280;">
+
+                    For repair enquiries, training information
+                    or business partnerships, contact us directly.
+
+                </p>
+              
+                <a class="button button-primary"
+                   href="tel:+265882251051">
+
+                    Call Us
+
+                </a>
+                <a class="button button-primary"
+                   href="https://wa.me/265882251051"
+                   target="_blank"
+                   style="margin-left:8px;">
+
+                    WhatsApp
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+  
+<!-- =====================================
+     FOOTER
+===================================== -->
+
+<footer>
+
+    <div class="footer-grid">
+
+
+        <div>
+
+            <h3>
+                NEVERS DIGITAL WORLD
+            </h3>
+
+            <p>
+                Professional mobile phone repair,
+                software services, hardware diagnostics
+                and technical training.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Services
+            </h3>
+
+            <ul>
+
+                <li>Android Services</li>
+
+                <li>iPhone Services</li>
+
+                <li>Hardware Repair</li>
+
+                <li>Diagnostics</li>
+
+                <li>Training</li>
+
+            </ul>
+
+        </div>
+
+
+        <div>
+
+            <h3>
+                Quick Links
+            </h3>
+
+            <ul>
+
+                <li>
+                    <a href="#home">Home</a>
+                </li>
+
+                <li>
+                    <a href="#services">Services</a>
+                </li>
+
+                <li>
+                    <a href="#training">Training</a>
+                </li>
+
+                <li>
+                    <a href="#about">About</a>
+                </li>
+
+                <li>
+                    <a href="#contact">Contact</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © <span id="year"></span>
+        Nevers Digital World. All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+
+<!-- =====================================
+     FLOATING WHATSAPP BUTTON
+===================================== -->
+
+<a class="whatsapp"
+   href="https://wa.me/26588221051"
+   target="_blank"
+   aria-label="Contact Nevers Digital World on WhatsApp">
+
+    ☎
+
+</a>
+<!-- =====================================
+     JAVASCRIPT
+===================================== -->
+
+<script>
+
+    /* Mobile navigation */
+
+    function toggleMenu() {
+
+        const navigation =
+            document.getElementById("navigation");
+
+        navigation.classList.toggle("active");
+
+    }
+
+
+    /* Automatically update copyright year */
+
+    document.getElementById("year").textContent =
+        new Date().getFullYear();
+
+
+    /* Close mobile menu after clicking a link */
+
+    document.querySelectorAll("nav a").forEach(function(link) {
+
+        link.addEventListener("click", function() {
+
+            document
+                .getElementById("navigation")
+                .classList.remove("active");
+
+        });
+
+    });
+
+</script>
+
+  
+</body>
+</html>
